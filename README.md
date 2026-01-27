@@ -19,11 +19,11 @@ This section is perfect for showing what you are learning and using.
 
 | Category | Skills/Tools |
 | :--- | :--- |
-| **Languages** | [e.g., Java, Python, C#, JavaScript, SQL] |
-| **Frameworks** | [e.g., Spring Boot, .NET, React] |
-| **QA/Testing** | [e.g., JUnit, Selenium, Postman, specific testing methodologies] |
-| **Architecture** | [e.g., UML, Design Patterns, Cloud Concepts (AWS/Azure)] |
-| **Tools/Version Control**| Git, GitHub, [e.g., IntelliJ IDEA, VS Code] |
+| **Languages** | [Java, Python, C#, JavaScript, SQL] |
+| **Frameworks** | [ Spring Boot, .NET, React] |
+| **QA/Testing** | [JUnit, Selenium, Postman, specific testing methodologies] |
+| **Architecture** | [UML, Design Patterns, Cloud Concepts (AWS/Azure)] |
+| **Tools/Version Control**| Git, GitHub, [IntelliJ IDEA, VS Code] |
 
 ---
 
@@ -33,5 +33,5 @@ I use GitHub to document my projects, showcase my personal learning initiatives,
 
 #### 🤝 Connect with Me
 
-* **LinkedIn:** [www.linkedin.com/in/parami-ranasinghe-67178a2a8]
+* **LinkedIn:** [www.linkedin.com/in/parami-ranasinghe]
 * **Email:** [paramirana2004@gmail.com]
