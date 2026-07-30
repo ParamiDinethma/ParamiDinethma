@@ -19,11 +19,11 @@ This section is perfect for showing what you are learning and using.
 
 | Category | Skills/Tools |
 | :--- | :--- |
-| **Languages** | [Java, Python, C#, JavaScript, SQL] |
-| **Frameworks** | [ Spring Boot, .NET, React] |
-| **QA/Testing** | [JUnit, Selenium, Postman, specific testing methodologies] |
-| **Architecture** | [UML, Design Patterns, Cloud Concepts (AWS/Azure)] |
-| **Tools/Version Control**| Git, GitHub, [IntelliJ IDEA, VS Code] |
+| **Languages** | Java, Python, C#, JavaScript, SQL |
+| **Frameworks** |  Spring Boot, .NET, React |
+| **QA/Testing** | JUnit, Selenium, Postman, specific testing methodologies |
+| **Architecture** | UML, Design Patterns, Cloud Concepts (AWS/Azure) |
+| **Tools/Version Control**| Git, GitHub, IntelliJ IDEA, VS Code |
 
 ---
 
